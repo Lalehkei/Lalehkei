@@ -40,6 +40,11 @@ public class Laleh extends BackendEngineer {
 | 🎒 [**gearshare-saga**](https://github.com/Lalehkei/gearshare-saga) | A peer-to-peer gear rental marketplace built as Kafka-driven microservices. The same business flow runs as an **orchestrated** or a **choreographed** saga, switched with one environment variable | Java · Spring Boot · Kafka · PostgreSQL · Docker Compose · JWT |
 | 🎓 **SkillShift+ Passport** <br><sub>🔒 private client repo</sub> | Humber capstone for a real client: a platform that gives internationally trained professionals a 0 to 1000 trust score. I owned the Credentials, Skills and Interview modules | Next.js 14 · TypeScript · Supabase · GPT-4o Vision |
 
+### 🎨 Frontend side
+
+- **[EventHub](https://github.com/Lalehkei/event-management-platform)** (Angular 18 · Signals · Reactive Forms): event booking app with a multi-step checkout · [live demo](https://event-management-platform-chi-two.vercel.app/)
+- **[GatherSphere](https://github.com/Lalehkei/gathersphere)** (React 18 · TanStack Query · Redux Toolkit): event platform with optimistic updates and route loaders
+
 ## 🛠 Tech I work with
 
 **Backend**
@@ -57,6 +62,12 @@ public class Laleh extends BackendEngineer {
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+**Frontend**
+<br>
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
 **Tooling**
 <br>
